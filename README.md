@@ -1,0 +1,2 @@
+# skdware
+duration lock
